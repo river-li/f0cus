@@ -510,10 +510,10 @@ struct WeekCalendarView: View {
             }
             .padding(.vertical, 8)
             
-            ScrollView {
-                GeometryReader { geometry in
-                    let dayWidth = (geometry.size.width - 50) / 7
-                    
+            GeometryReader { geometry in
+                let dayWidth = (geometry.size.width - 50) / 7
+                
+                ScrollView {
                     ZStack(alignment: .topLeading) {
                         // Hour grid background
                         VStack(spacing: 0) {
@@ -573,18 +573,22 @@ struct WeekCalendarView: View {
                                 onTap: { onEventTap(event) }
                             )
                         }
+                        
+                        // Invisible overlay for drag gesture
+                        Color.clear
+                            .contentShape(Rectangle())
+                            .frame(width: geometry.size.width, height: CGFloat(24 * hourHeight))
+                            .modifier(CalendarDragGesture(
+                                slotHeight: hourHeight,
+                                slotWidth: dayWidth,
+                                timeSlotMinutes: 60, // Week view uses hour slots
+                                startOfDay: weekDays.first ?? selectedDate,
+                                dayOffset: 0,
+                                xOffset: 50,
+                                dayCount: 7
+                            ))
                     }
                     .frame(height: CGFloat(24 * hourHeight))
-                    .contentShape(Rectangle())
-                    .modifier(CalendarDragGesture(
-                        slotHeight: hourHeight,
-                        slotWidth: dayWidth,
-                        timeSlotMinutes: 60, // Week view uses hour slots
-                        startOfDay: weekDays.first ?? selectedDate,
-                        dayOffset: 0,
-                        xOffset: 50,
-                        dayCount: 7
-                    ))
                 }
             }
         }
