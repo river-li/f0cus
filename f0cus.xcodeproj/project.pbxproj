@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		732AC1CC2E6131380040FCBB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 732AC1B22E6131360040FCBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 732AC1B92E6131360040FCBB;
+			remoteInfo = f0cus;
+		};
+		732AC1D62E6131380040FCBB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 732AC1B22E6131360040FCBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 732AC1B92E6131360040FCBB;
+			remoteInfo = f0cus;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		732AC1BA2E6131360040FCBB /* f0cus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = f0cus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		732AC1CB2E6131380040FCBB /* f0cusTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = f0cusTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		732AC1D52E6131380040FCBB /* f0cusUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = f0cusUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		732AC1BC2E6131360040FCBB /* f0cus */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = f0cus;
+			sourceTree = "<group>";
+		};
+		732AC1CE2E6131380040FCBB /* f0cusTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = f0cusTests;
+			sourceTree = "<group>";
+		};
+		732AC1D82E6131380040FCBB /* f0cusUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = f0cusUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		732AC1B72E6131360040FCBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		732AC1C82E6131380040FCBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		732AC1D22E6131380040FCBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		732AC1B12E6131360040FCBB = {
+			isa = PBXGroup;
+			children = (
+				732AC1BC2E6131360040FCBB /* f0cus */,
+				732AC1CE2E6131380040FCBB /* f0cusTests */,
+				732AC1D82E6131380040FCBB /* f0cusUITests */,
+				732AC1BB2E6131360040FCBB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		732AC1BB2E6131360040FCBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				732AC1BA2E6131360040FCBB /* f0cus.app */,
+				732AC1CB2E6131380040FCBB /* f0cusTests.xctest */,
+				732AC1D52E6131380040FCBB /* f0cusUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		732AC1B92E6131360040FCBB /* f0cus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 732AC1DF2E6131380040FCBB /* Build configuration list for PBXNativeTarget "f0cus" */;
+			buildPhases = (
+				732AC1B62E6131360040FCBB /* Sources */,
+				732AC1B72E6131360040FCBB /* Frameworks */,
+				732AC1B82E6131360040FCBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				732AC1BC2E6131360040FCBB /* f0cus */,
+			);
+			name = f0cus;
+			packageProductDependencies = (
+			);
+			productName = f0cus;
+			productReference = 732AC1BA2E6131360040FCBB /* f0cus.app */;
+			productType = "com.apple.product-type.application";
+		};
+		732AC1CA2E6131380040FCBB /* f0cusTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 732AC1E22E6131380040FCBB /* Build configuration list for PBXNativeTarget "f0cusTests" */;
+			buildPhases = (
+				732AC1C72E6131380040FCBB /* Sources */,
+				732AC1C82E6131380040FCBB /* Frameworks */,
+				732AC1C92E6131380040FCBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				732AC1CD2E6131380040FCBB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				732AC1CE2E6131380040FCBB /* f0cusTests */,
+			);
+			name = f0cusTests;
+			packageProductDependencies = (
+			);
+			productName = f0cusTests;
+			productReference = 732AC1CB2E6131380040FCBB /* f0cusTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		732AC1D42E6131380040FCBB /* f0cusUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 732AC1E52E6131380040FCBB /* Build configuration list for PBXNativeTarget "f0cusUITests" */;
+			buildPhases = (
+				732AC1D12E6131380040FCBB /* Sources */,
+				732AC1D22E6131380040FCBB /* Frameworks */,
+				732AC1D32E6131380040FCBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				732AC1D72E6131380040FCBB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				732AC1D82E6131380040FCBB /* f0cusUITests */,
+			);
+			name = f0cusUITests;
+			packageProductDependencies = (
+			);
+			productName = f0cusUITests;
+			productReference = 732AC1D52E6131380040FCBB /* f0cusUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		732AC1B22E6131360040FCBB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					732AC1B92E6131360040FCBB = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					732AC1CA2E6131380040FCBB = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 732AC1B92E6131360040FCBB;
+					};
+					732AC1D42E6131380040FCBB = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 732AC1B92E6131360040FCBB;
+					};
+				};
+			};
+			buildConfigurationList = 732AC1B52E6131360040FCBB /* Build configuration list for PBXProject "f0cus" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 732AC1B12E6131360040FCBB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 732AC1BB2E6131360040FCBB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				732AC1B92E6131360040FCBB /* f0cus */,
+				732AC1CA2E6131380040FCBB /* f0cusTests */,
+				732AC1D42E6131380040FCBB /* f0cusUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		732AC1B82E6131360040FCBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		732AC1C92E6131380040FCBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		732AC1D32E6131380040FCBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		732AC1B62E6131360040FCBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		732AC1C72E6131380040FCBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		732AC1D12E6131380040FCBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		732AC1CD2E6131380040FCBB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 732AC1B92E6131360040FCBB /* f0cus */;
+			targetProxy = 732AC1CC2E6131380040FCBB /* PBXContainerItemProxy */;
+		};
+		732AC1D72E6131380040FCBB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 732AC1B92E6131360040FCBB /* f0cus */;
+			targetProxy = 732AC1D62E6131380040FCBB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		732AC1DD2E6131380040FCBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		732AC1DE2E6131380040FCBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		732AC1E02E6131380040FCBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = f0cus/f0cus.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"f0cus/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = li.zichuan.f0cus;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		732AC1E12E6131380040FCBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = f0cus/f0cus.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"f0cus/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = li.zichuan.f0cus;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		732AC1E32E6131380040FCBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = li.zichuan.f0cusTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/f0cus.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/f0cus";
+			};
+			name = Debug;
+		};
+		732AC1E42E6131380040FCBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = li.zichuan.f0cusTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/f0cus.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/f0cus";
+			};
+			name = Release;
+		};
+		732AC1E62E6131380040FCBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = li.zichuan.f0cusUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = f0cus;
+			};
+			name = Debug;
+		};
+		732AC1E72E6131380040FCBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = li.zichuan.f0cusUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = f0cus;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		732AC1B52E6131360040FCBB /* Build configuration list for PBXProject "f0cus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				732AC1DD2E6131380040FCBB /* Debug */,
+				732AC1DE2E6131380040FCBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		732AC1DF2E6131380040FCBB /* Build configuration list for PBXNativeTarget "f0cus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				732AC1E02E6131380040FCBB /* Debug */,
+				732AC1E12E6131380040FCBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		732AC1E22E6131380040FCBB /* Build configuration list for PBXNativeTarget "f0cusTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				732AC1E32E6131380040FCBB /* Debug */,
+				732AC1E42E6131380040FCBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		732AC1E52E6131380040FCBB /* Build configuration list for PBXNativeTarget "f0cusUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				732AC1E62E6131380040FCBB /* Debug */,
+				732AC1E72E6131380040FCBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 732AC1B22E6131360040FCBB /* Project object */;
+}
